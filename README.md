@@ -37,8 +37,9 @@ A modern, opinionated, high-performance serverless API template. Built with the 
 #### 1. Use this Template
 
 ```bash
-git clone [https://github.com/your-username/your-repo-name.git](https://github.com/your-username/your-repo-name.git) my-api
-cd my-api
+git clone https://github.com/cjy1998/bun-hono-drizzle-starter
+```
+```bash
 bun install
 ```
 
@@ -171,10 +172,10 @@ bun run deploy
 #### 1. 获取项目
 
 ```bash
-git clone [https://github.com/your-username/your-repo-name.git](https://github.com/your-username/your-repo-name.git) my-api
-cd my-api
+git clone https://github.com/cjy1998/bun-hono-drizzle-starter
+```
+```bash
 bun install
-
 ```
 
 #### 2. 配置 Cloudflare 资源
